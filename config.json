@@ -1,0 +1,8 @@
+{
+  "bot_token": "YOUR_BOT_TOKEN_HERE",
+  "admin_role_name": "Bot Admin",
+  "default_check_interval_hours": 4,
+  "gw2_embed_color": 10233776,
+  "price_tracker_top_n": 10,
+  "database_path": "bot_data.db"
+}
